@@ -3,7 +3,7 @@ module go.unistack.org/micro-config-consul/v5
 go 1.26.10
 
 require (
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	github.com/hashicorp/consul/api v1.35.1
 	github.com/hashicorp/go-hclog v1.6.3
 	go.unistack.org/micro/v5 v5.0.4
